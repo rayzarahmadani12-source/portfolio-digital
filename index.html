@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Digital Rayza</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <a onclick="showPage('home')">Home</a>
+      <a onclick="showPage('skills')">Skills</a>
+      <a onclick="showPage('sertifikasi')">Certificates</a>
+      <a onclick="showPage('certificates')">Pict Certificates</a>
+      <a onclick="showPage('contact')">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="active" style="background:#b88b5a; color:white; text-align:center; position:relative;">
+    <h1>Kenalan Yuk</h1>
+    <p>Saya adalah pelajar SMK jurusan Teknik Komputer dan Jaringan<br>
+    yang memiliki minat besar dalam dunia IT.<br>
+    khususnya pada bidang jaringan komputer, troubleshooting, dan perangkat keras.</p>
+
+    <div class="photo-frame">
+      <img src="image/foto1.jpg" alt="Foto Profil Rayza">
+    </div>
+
+    <button id="follow-btn" class="btn">Follow Me</button>
+
+    <div id="biodata-preview" style="display:none; background:#fff; color:#333; max-width:600px; margin:30px auto; padding:25px; border-radius:20px; box-shadow:0 6px 16px rgba(0,0,0,0.25); text-align:left;">
+      <p><b>Nama:</b> Ray’za Rahmadani Putri</p>
+      <p><b>Hobi:</b> Menulis dan Mendengarkan Musik</p>
+      <p><b>Motivasi:</b> “Langkah kecil hari ini lebih baik daripada rencana besar yang tak pernah dijalankan.”</p>
+      <button id="close-preview" style="margin-top:15px; padding:10px 20px; border:none; border-radius:12px; background:#f2c57c; color:#333; font-weight:600; cursor:pointer;">⬅ Kembali</button>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#c2b280;">
+    <h1>Skills</h1>
+    <div class="skill-frame">
+      <div class="skill-photos">
+        <img src="image/skills1.jpg" alt="Foto Skill 1">
+        <img src="image/skills2.jpg" alt="Foto Skill 2">
+      </div>
+      <ul>
+        <li>Instalasi Debian</li>
+        <li>Instalasi Windows</li>
+        <li>Konfigurasi Cisco Packet Tracer</li>
+        <li>Linux Command</li>
+        <li>Winbox MikroTik</li>
+        <li>Instalasi PNETLab</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sertifikasi" style="background:#f09b65; padding:60px 10%; text-align:center;">
+    <h1>Certificates</h1>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <h3>Aguna Course</h3>
+        <ul>
+          <li>Linux Fundamental</li>
+          <li>Network Fundamental</li>
+          <li>Virtual Machine Fundamental</li>
+          <li>Python Fundamental</li>
+          <li>Simulasi Jaringan dengan PNETLab</li>
+        </ul>
+      </div>
+
+      <div class="cert-card">
+        <h3>Fortinet Training Institute</h3>
+        <ul>
+          <li>Introduction to the Threat Landscape</li>
+          <li>Getting Started in Cybersecurity</li>
+        </ul>
+      </div>
+
+      <div class="cert-card">
+        <h3>Sertifikasi Lainnya</h3>
+        <ul>
+          <li>Career Essentials in Generative AI</li>
+          <li>MikroTik MTCNA</li>
+          <li>CCNA: Introduction to Networks</li>
+          <li>Belajar HTML</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates" style="background:#f7c99b;">
+    <h1>Pict Certificates</h1>
+    <div class="certificate-grid">
+      <img src="sertifikat/cybersecurity.jpg" alt="Sertifikat 1">
+      <img src="sertifikat/ccna.jpg" alt="Sertifikat 2">
+      <img src="sertifikat/mtcna.jpg" alt="Sertifikat 3">
+      <img src="sertifikat/linekdln.jpg" alt="Sertifikat 4">
+      <img src="sertifikat/belajarhtml.jpg" alt="Sertifikat 5">
+      <img src="sertifikat/networkfundamental.jpg" alt="Sertifikat 6">
+      <img src="sertifikat/linuxfundamental.jpg" alt="Sertifikat 7">
+      <img src="sertifikat/threatlandscape.jpg" alt="Sertifikat 8">
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff3e0;">
+    <h1>Contact</h1>
+    <div class="contact">
+      <p>📷 Instagram: @rayza.rahma</p>
+      <p>📱 WhatsApp: +62 858 9501 6467</p>
+      <p>📧 Email: rayzarahma@gmail.com</p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
